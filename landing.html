@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOB – Send the robot in first</title>
+<meta name="description" content="BOB is a rescue robot that streams live and thermal video from places people can't safely go.">
+<meta name="theme-color" content="#0A0A0C">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="landing.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="landing">bob</a>
+  <nav aria-label="Main">
+    <a href="#product">Product</a><a href="#flow">How it works</a><a href="#why">Why Bob</a><a href="scenarios">Scenarios</a><a href="simulation">Simulation</a>
+  </nav>
+  <div class="nav-r"><a href="index#live" class="login">Control room</a><a href="simulation" class="pill">Try the simulator</a></div>
+</header>
+
+<main>
+<section class="hero">
+  <p class="kicker">rescue robotics / live from the rubble</p>
+  <h1>Send Bob in first.<br>See what's <span id="swap" aria-live="polite">inside</span></h1>
+  <p class="sub">A phone on a rocker-bogie robot becomes the rescue team's eyes. Live video, thermal view and a scout drone, all in a browser tab.</p>
+  <div class="app" id="app">
+    <div class="tabs" id="tabs" role="tablist" aria-label="Product tour"></div>
+    <div class="panel" id="panel" role="tabpanel"></div>
+  </div>
+</section>
+
+<section class="strip" id="why">
+  <div class="stat"><b>1080p</b><span>live video, down to 360p on a weak link</span></div>
+  <div class="stat"><b>3</b><span>disaster scenarios to rehearse</span></div>
+  <div class="stat"><b>0</b><span>apps to install: it runs in Chrome</span></div>
+  <div class="stat"><b>1</b><span>private channel per robot</span></div>
+</section>
+
+<section class="split" id="flow">
+  <canvas id="waves" aria-label="Flowing video streams animation" role="img"></canvas>
+  <div class="copy">
+    <p class="kicker">browser to browser</p>
+    <h2>One tab on the robot.<br>One tab in the control room.</h2>
+    <p>The phone on Bob opens the site and starts streaming through LiveKit. The team opens the same site, enters a passcode and watches. If the network drops, both sides reconnect on their own.</p>
+    <a class="pill" href="index#live">Open the control room</a>
+  </div>
+</section>
+
+<section class="split rev" id="product">
+  <div class="copy">
+    <p class="kicker">what is inside</p>
+    <h2>Built to survive the bad day.</h2>
+    <div class="acc" id="acc"></div>
+  </div>
+  <div class="orb"><canvas id="orb" aria-label="Orbiting node graph" role="img"></canvas><div class="pills" id="pills"></div></div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="cols">
+    <div><h3>Product</h3><a href="index#live">Control room</a><a href="simulation">Simulation</a><a href="scenarios">Scenarios</a></div>
+    <div><h3>Learn</h3><a href="index#guide">How to use Bob</a><a href="index#inside">Inside Bob</a><a href="more">More</a></div>
+    <div><h3>Team</h3><a href="index#team">Meet the team</a><a href="index#contact">Contact</a></div>
+  </div>
+  <div class="word" aria-hidden="true">BOB</div>
+</footer>
+<script type="module" src="js/landing.js"></script>
+</body>
+</html>
