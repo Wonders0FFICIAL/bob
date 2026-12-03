@@ -9,7 +9,7 @@ const config: Config = {
         panel: "#121215",
         ink: "#FAFAFA",
         muted: "#8E8E98",
-        accent: "#FF570A",
+        accent: "#FFD60A",
         mint: "#25E2A8",
         diff: "#FF4D4D",
       },

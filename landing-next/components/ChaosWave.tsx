@@ -6,7 +6,7 @@ import { links } from "@/lib/site";
 
 const COUNT = 28;
 const STOPS: [number, number, number][] = [
-  [255, 87, 10],
+  [255, 214, 10],
   [255, 176, 32],
   [37, 226, 168],
   [255, 77, 77],

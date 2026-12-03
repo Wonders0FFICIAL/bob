@@ -11,8 +11,8 @@ function Feed({ boxes = false, thermal = false }: { boxes?: boolean; thermal?: b
           </linearGradient>
           <radialGradient id="heat" cx="0.5" cy="0.5" r="0.5">
             <stop offset="0" stopColor="#ffd34d" stopOpacity="0.95" />
-            <stop offset="0.45" stopColor="#ff570a" stopOpacity="0.55" />
-            <stop offset="1" stopColor="#ff570a" stopOpacity="0" />
+            <stop offset="0.45" stopColor="#ffb020" stopOpacity="0.55" />
+            <stop offset="1" stopColor="#ffb020" stopOpacity="0" />
           </radialGradient>
         </defs>
         <rect width="320" height="200" fill="url(#floor)" />
@@ -85,7 +85,7 @@ export function ScoutWindow() {
             <rect x="150" y="30" width="90" height="70" rx="3" fill="#1c1c22" stroke="#2b2b34" />
             <rect x="200" y="120" width="80" height="50" rx="3" fill="#1c1c22" stroke="#2b2b34" />
             <path d="M30 170 C 90 150, 100 100, 150 110 S 230 70, 262 52" fill="none" stroke="#25E2A8" strokeWidth="2" strokeDasharray="5 4" />
-            <circle cx="30" cy="170" r="6" fill="#FF570A" />
+            <circle cx="30" cy="170" r="6" fill="#FFD60A" />
             <circle cx="262" cy="52" r="5" fill="#25E2A8" />
           </svg>
           <span className="absolute bottom-2 left-3 font-mono text-[10px] text-muted">BOB · launch point</span>

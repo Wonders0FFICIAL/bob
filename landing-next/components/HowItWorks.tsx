@@ -61,7 +61,7 @@ function Sphere({ active }: { active: number }) {
     for (const q of pts) {
       const near = (q.d + 1) / 2;
       const glow = Math.max(0, Math.sin((q.x + q.y) * 0.02 + t / 600 + hot) - 0.82) * 5;
-      ctx.fillStyle = glow > 0.2 ? `rgba(255,87,10,${0.4 + glow * 0.5})` : `rgba(250,250,250,${0.1 + near * 0.55})`;
+      ctx.fillStyle = glow > 0.2 ? `rgba(255,214,10,${0.4 + glow * 0.5})` : `rgba(250,250,250,${0.1 + near * 0.55})`;
       ctx.beginPath();
       ctx.arc(q.x, q.y, 0.7 + near * 1.1 + glow, 0, Math.PI * 2);
       ctx.fill();
@@ -86,9 +86,9 @@ function Sphere({ active }: { active: number }) {
     for (let k = 0; k < 3; k++) {
       const rr = R * (1.12 + k * 0.14);
       const start = t / 1000 * (0.5 - k * 0.15) + hot + k * 2;
-      ctx.strokeStyle = k === 0 ? "rgba(255,87,10,0.8)" : "rgba(255,176,32,0.35)";
+      ctx.strokeStyle = k === 0 ? "rgba(255,214,10,0.8)" : "rgba(255,176,32,0.35)";
       ctx.lineWidth = k === 0 ? 1.6 : 1;
-      ctx.shadowColor = "rgba(255,87,10,0.8)";
+      ctx.shadowColor = "rgba(255,214,10,0.8)";
       ctx.shadowBlur = k === 0 ? 12 : 0;
       ctx.beginPath();
       ctx.ellipse(cx, cy, rr, rr * 0.38, -0.4 + k * 0.3, start, start + 1.2 + k * 0.5);

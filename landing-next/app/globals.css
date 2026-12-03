@@ -14,7 +14,7 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-::selection { background: #ff570a; color: #0a0a0c; }
+::selection { background: #ffd60a; color: #0a0a0c; }
 
 @layer components {
   .kicker {

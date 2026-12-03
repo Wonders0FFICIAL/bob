@@ -34,7 +34,7 @@ function Wordmark() {
           const fade = 1 - (y / h) * 0.85;
           const d = p.on ? Math.hypot(x - p.x, y - p.y) : 999;
           const lift = d < 90 ? 1 - d / 90 : 0;
-          ctx.fillStyle = lift > 0 ? `rgba(255,87,10,${0.5 + lift * 0.5})` : `rgba(250,250,250,${0.08 + fade * 0.3})`;
+          ctx.fillStyle = lift > 0 ? `rgba(255,255,255,${0.6 + lift * 0.4})` : `rgba(255,214,10,${0.1 + fade * 0.6})`;
           ctx.beginPath();
           ctx.arc(x, y, gap * (0.2 + lift * 0.15), 0, Math.PI * 2);
           ctx.fill();
