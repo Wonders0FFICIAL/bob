@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "export": "next build && rm -rf ../landing && cp -r out ../landing"
   },
   "dependencies": {
     "framer-motion": "^11.18.2",
