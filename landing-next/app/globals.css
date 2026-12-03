@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+html { scroll-behavior: smooth; background: #0a0a0c; }
+
+body {
+  background: #0a0a0c;
+  color: #fafafa;
+  font-family: var(--font-geist), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: #ff570a; color: #0a0a0c; }
+
+@layer components {
+  .kicker {
+    @apply font-mono text-[11px] uppercase tracking-[0.14em];
+  }
+  .display {
+    @apply font-semibold tracking-display;
+  }
+  .panel {
+    @apply rounded-xl border border-hair bg-panel;
+  }
+  .section {
+    @apply mx-auto w-full max-w-[1200px] px-5 md:px-8;
+  }
+  .btn-pill {
+    @apply inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2 text-sm font-medium text-obsidian transition hover:bg-white;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 rounded-full border border-hair px-4 py-2 text-sm font-medium text-ink transition hover:border-white/25;
+  }
+}
+
+.dot-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+@keyframes pulse-soft { 50% { opacity: 0.35; } }
+.pulse-soft { animation: pulse-soft 1.8s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .pulse-soft { animation: none; }
+}
