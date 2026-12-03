@@ -1,6 +1,6 @@
 import Reveal from "./Reveal";
 import { Badge, WindowChrome } from "./mock/Primitives";
-import { ASSET, links } from "@/lib/site";
+import Embed from "./Embed";
 
 const PARTS: [string, string, string, "mint" | "muted" | "orange"][] = [
   ["FlySky controller", "Main driving controller", "Built", "mint"],
@@ -41,27 +41,9 @@ export default function Inside() {
 
       <Reveal delay={0.05}>
         <div className="panel mt-12 overflow-hidden">
-          <WindowChrome title="bob-v3.glb · concept" right={<Badge tone="orange">Concept v3</Badge>} />
-          <div className="grid lg:grid-cols-[1.6fr_1fr]">
-            <div className="relative border-b border-hair lg:border-b-0 lg:border-r">
-              <img
-                src={`${ASSET}/bob-v3-poster.webp`}
-                width={960}
-                height={600}
-                alt="BOB v3 concept: a four-wheel-drive rover under a charcoal shell with a round camera eye, lights at the front and a drone hangar on the roof."
-                className="h-full w-full object-cover"
-              />
-            </div>
-            <div className="flex flex-col justify-between gap-6 p-6">
-              <div>
-                <h3 className="text-lg font-semibold">Turn it around yourself</h3>
-                <p className="mt-2 text-sm text-muted">
-                  The interactive model lets you drag to rotate, pick a part to zoom in, launch Pip and open the hangar.
-                  Sizes may change when the real parts arrive.
-                </p>
-              </div>
-              <a href={links.inside} className="btn-pill self-start">Open the 3D model</a>
-            </div>
+          <WindowChrome title="bob-v3 · interactive model" right={<Badge tone="orange">Concept v3</Badge>} />
+          <div className="p-3 sm:p-5">
+            <Embed name="model" src="/embed-model.html" title="Interactive 3D model of BOB" minHeight={560} />
           </div>
         </div>
       </Reveal>

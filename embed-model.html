@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>BOB embed</title>
+<link rel="stylesheet" href="embed-style.css">
+</head>
+<body class="embed embed-model">
+    <div class="bob3d" id="bob3d" data-state="idle">
+      <div class="bob3d-stage">
+        <img class="bob3d-poster" src="models/bob-v3-poster.webp" width="960" height="600" alt="Bob v3 concept model: a four-wheel-drive rover under a charcoal shell with orange fenders, a round camera eye and lights at the front and a drone hangar on the roof.">
+        <canvas class="bob3d-canvas" tabindex="0" role="img" aria-label="Interactive 3D model of Bob. Drag or use the arrow keys to turn it, plus and minus to zoom, 1 to 9 to pick a part, P Bob or Pip, G launch Pip, O hangar, H shell, L lights, T tour, F full screen, R reset."></canvas>
+        <p class="bob3d-msg" role="status">Loading 3D model…</p>
+        <button class="bob3d-load" type="button" hidden>Load 3D model</button>
+        <span class="bob3d-badge">Concept v3</span>
+        <div class="bob3d-top">
+          <div class="bob3d-modes" role="group" aria-label="Model">
+            <button type="button" data-mode="bob" aria-pressed="true">Bob</button>
+            <button type="button" data-mode="pip" aria-pressed="false">Pip</button>
+          </div>
+          <button type="button" data-act="tour" aria-pressed="false">Tour</button>
+          <button type="button" data-act="full">Full screen</button>
+        </div>
+        <div class="bob3d-tools" role="group" aria-label="View controls">
+          <button type="button" data-act="reset">Reset view</button>
+          <button type="button" data-act="fly" aria-pressed="false">Launch Pip</button>
+          <button type="button" data-act="doors" aria-pressed="false">Open hangar</button>
+          <button type="button" data-act="shell" aria-pressed="false">Hide shell</button>
+          <button type="button" data-act="lights" aria-pressed="false">Lights off</button>
+          <button type="button" data-act="zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" data-act="zoom-out" aria-label="Zoom out">&minus;</button>
+        </div>
+      </div>
+      <div class="bob3d-side">
+        <div class="bob3d-info" aria-live="polite">
+          <h3 class="bob3d-title">Bob v3</h3>
+          <p class="bob3d-text">Drag to turn Bob around, or pick a part to zoom in on it. This is a concept model, so sizes may change when the real parts arrive. Parts marked Design plan are not built yet.</p>
+        </div>
+        <p class="bob3d-keys">Keys: arrows turn, + and &minus; zoom, 1 to 9 pick a part, P Bob or Pip, G launch Pip, O hangar, H shell, L lights, T tour, F full screen, R reset.</p>
+        <div class="bob3d-parts" data-set="bob" role="group" aria-label="Parts of Bob">
+          <button type="button" data-part="shell" aria-pressed="false">Protective shell</button>
+          <button type="button" data-part="eye" aria-pressed="false">Camera eye</button>
+          <button type="button" data-part="lights" aria-pressed="false">Lights and display</button>
+          <button type="button" data-part="hangar" aria-pressed="false">Drone hangar</button>
+          <button type="button" data-part="payload" aria-pressed="false">Payload bay</button>
+          <button type="button" data-part="chassis" aria-pressed="false">Chassis and electronics</button>
+          <button type="button" data-part="suspension" aria-pressed="false">Suspension</button>
+          <button type="button" data-part="wheels" aria-pressed="false">Wheels and drive</button>
+          <button type="button" data-part="tape" aria-pressed="false">Reflective tape</button>
+        </div>
+        <div class="bob3d-parts" data-set="pip" role="group" aria-label="Parts of Pip" hidden>
+          <button type="button" data-part="pip-cameras" aria-pressed="false">Cameras</button>
+          <button type="button" data-part="pip-lights" aria-pressed="false">Lights</button>
+          <button type="button" data-part="pip-dispenser" aria-pressed="false">Dispenser</button>
+          <button type="button" data-part="pip-rings" aria-pressed="false">Ducts and motors</button>
+          <button type="button" data-part="pip-frame" aria-pressed="false">Frame and battery</button>
+        </div>
+        <fieldset class="bob3d-colors">
+          <legend>Colour scheme</legend>
+          <label><input type="radio" name="bob3d-scheme" value="hybrid" checked> Charcoal and orange</label>
+          <label><input type="radio" name="bob3d-scheme" value="orange"> Safety orange</label>
+          <label><input type="radio" name="bob3d-scheme" value="charcoal"> Charcoal and tape</label>
+          <label><input type="radio" name="bob3d-scheme" value="red"> Rescue red</label>
+          <p class="bob3d-scheme-note">Dark shell hides soot, orange fenders and doors stand out, tape adds more.</p>
+        </fieldset>
+      </div>
+    </div>
+<script src="vendor/livekit-client.umd.js" defer></script>
+<script type="module" src="js/embed.js"></script>
+</body>
+</html>

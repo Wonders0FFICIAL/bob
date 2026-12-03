@@ -4,6 +4,7 @@ import Trust from "@/components/Trust";
 import ChaosWave from "@/components/ChaosWave";
 import DeepDives from "@/components/DeepDives";
 import HowItWorks from "@/components/HowItWorks";
+import LiveRoom from "@/components/LiveRoom";
 import Watch from "@/components/Watch";
 import Inside from "@/components/Inside";
 import Roadmap from "@/components/Roadmap";
@@ -19,6 +20,7 @@ export default function Page() {
         <Hero />
         <Trust />
         <ChaosWave />
+        <LiveRoom />
         <DeepDives />
         <HowItWorks />
         <Watch />
