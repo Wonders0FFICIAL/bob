@@ -6,9 +6,10 @@ import { links } from "@/lib/site";
 
 const nav = [
   { label: "How it works", href: "#how" },
-  { label: "Where it helps", href: "#where" },
-  { label: "Scenarios", href: links.scenarios },
-  { label: "About us", href: links.more },
+  { label: "Control room", href: "#live" },
+  { label: "Inside BOB", href: "#inside" },
+  { label: "Roadmap", href: "#roadmap" },
+  { label: "Team", href: "#team" },
 ];
 
 export default function Navbar() {

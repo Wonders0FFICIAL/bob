@@ -1,7 +1,8 @@
-export const SITE = "https://bob.jrofficial.org";
+export const SITE = "";
+export const ASSET = "/landing";
 
 export const links = {
-  home: `${SITE}/`,
+  home: "/",
   control: `${SITE}/#live`,
   guide: `${SITE}/#guide`,
   scenarios: `${SITE}/scenarios`,

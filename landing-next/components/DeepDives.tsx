@@ -5,6 +5,7 @@ import { links } from "@/lib/site";
 
 const BLOCKS = [
   {
+    id: "live",
     kicker: "01 · Control room",
     title: "One screen. Three private channels.",
     View: ControlWindow,
@@ -48,8 +49,8 @@ const BLOCKS = [
 export default function DeepDives() {
   return (
     <section className="section space-y-28 py-16">
-      {BLOCKS.map(({ kicker, title, View, items, href, cta }, i) => (
-        <div key={kicker} className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+      {BLOCKS.map(({ id, kicker, title, View, items, href, cta }, i) => (
+        <div key={kicker} id={id} className="scroll-mt-28 grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
           <Reveal className={i % 2 ? "lg:order-2" : ""}>
             <View />
           </Reveal>

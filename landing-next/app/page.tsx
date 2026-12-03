@@ -4,6 +4,11 @@ import Trust from "@/components/Trust";
 import ChaosWave from "@/components/ChaosWave";
 import DeepDives from "@/components/DeepDives";
 import HowItWorks from "@/components/HowItWorks";
+import Watch from "@/components/Watch";
+import Inside from "@/components/Inside";
+import Roadmap from "@/components/Roadmap";
+import Team from "@/components/Team";
+import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
 export default function Page() {
@@ -16,6 +21,11 @@ export default function Page() {
         <ChaosWave />
         <DeepDives />
         <HowItWorks />
+        <Watch />
+        <Inside />
+        <Roadmap />
+        <Team />
+        <Contact />
       </main>
       <Footer />
     </>
